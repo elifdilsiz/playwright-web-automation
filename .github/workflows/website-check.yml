@@ -1,0 +1,12 @@
+name: Demo Website Availability Check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check SauceDemo accessibility
+        run: curl --fail --location --max-time 30 https://www.saucedemo.com/
